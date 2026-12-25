@@ -33,7 +33,7 @@
         "drupal/drupal_cms_starter": "^2",
         "drupal/project_browser": "^2.1",
         "drupal/webform": "^6.3",
-        "drush/drush": "^13.8"
+        "drush/drush": "^15.0"
     },
     "require-dev": {
         "drupal/core-dev": "^11.4"
